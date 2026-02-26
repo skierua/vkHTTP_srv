@@ -1,0 +1,43 @@
+#endpoints:
+endpoint:
+  path: /
+  type: html
+  text: data/root.html
+  cash: 0
+
+endpoint:
+  path: /clients
+  type: sql
+  text: select * from client
+  cash: 0
+
+endpoint:
+  path: /items
+  type: sql
+  text: select * from item
+  cash: 0
+
+endpoint:
+    path: /item
+    type: sql
+    text: select * from item where pkey = ?
+    cash: 0
+
+endpoint:
+  path: /acntbal
+  type: sql
+  text: select *from acntbal
+#  text: select acntno, client, acntnote, mask, trade from acntbal
+  cash: 0
+
+endpoint:
+  path: /clients_old
+  type: sql
+  text: select * from test1db
+
+endpoint:
+  path: /about
+  type:   html
+  text: data/about.html
+  cash: 0
+
